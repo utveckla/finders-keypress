@@ -21,6 +21,7 @@ follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - Generalized the "knob" terminology to "scroll" / "scroll wheel" throughout the
   UI, docs, and code identifiers.
+- Development and CI use Node 22 instead of 20, which jsdom 31 requires.
 
 ## [2.1.0]
 
